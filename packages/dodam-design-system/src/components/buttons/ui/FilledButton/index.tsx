@@ -13,6 +13,7 @@ export const FilledButton = ({
   size = "medium",
   display = "inline",
   disabled = false,
+  type,
   onClick,
   buttonCustomStyle = {},
   children,
@@ -24,6 +25,7 @@ export const FilledButton = ({
       $buttonCustomStyle={buttonCustomStyle}
       $disabled={disabled}
       disabled={disabled}
+      type={type}
       $role={role}
       $size={size}
       $display={display}

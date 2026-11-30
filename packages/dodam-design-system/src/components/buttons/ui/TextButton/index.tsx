@@ -13,6 +13,7 @@ export const TextButton = ({
   onClick,
   buttonCustomStyle = {},
   disabled = false,
+  type,
   children
 }: PropsWithChildren<Partial<TextButtonProps>>) => {
   const [pressed, setPressed] = useState(false);
@@ -30,6 +31,8 @@ export const TextButton = ({
     <MotionContainer
       $buttonCustomStyle={buttonCustomStyle}
       $disabled={disabled.toString()}
+      disabled={disabled}
+      type={type}
       $size={size}
       $pressed={pressed}
       onClick={onClick}

@@ -14,6 +14,7 @@ export interface IconButtonProps {
   iconSize?: number;
   onClick?: () => void;
   disabled?: boolean;
+  type?: "button" | "submit" | "reset";
   customStyle?: CSSObject;
 }
 
@@ -23,6 +24,7 @@ export const IconButton = ({
   iconSize,
   onClick,
   disabled = false,
+  type,
   customStyle = {},
 }: IconButtonProps) => {
   const [pressed, setPressed] = useState(false);
@@ -50,6 +52,7 @@ export const IconButton = ({
       $disabled={disabled}
       $pressed={pressed}
       $customStyle={customStyle}
+      type={type}
       onClick={disabled ? undefined : onClick}
       onMouseDown={handlePressIn}
       onMouseUp={handlePressOut}
