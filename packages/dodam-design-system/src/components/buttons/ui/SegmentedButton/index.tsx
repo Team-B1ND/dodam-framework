@@ -52,6 +52,7 @@ export const SegmentedButton = ({
       {data.map((item) => (
         <MotionItem
           key={item.value}
+          type="button"
           $isActive={item.isActive.toString()}
           $itemCustomStyle={itemCustomStyle}
           onClick={() => onClick(item.value)}
